@@ -1,0 +1,19 @@
+CUDA_VISIBLE_DEVICES=0 python inference_basic.py \
+ --pretrained_model_name_or_path="/root/StableAnimator_Music/checkpoints/stable-video-diffusion-img2vid-xt" \
+ --output_dir="/root/basic_infer" \
+ --validation_music="/root/gLH_sBM_cAll_d16_mLH0_ch09.h5" \
+ --validation_image="/root/0444.png" \
+ --width=512 \
+ --height=512 \
+ --length=100 \
+ --guidance_scale=3.0 \
+ --num_inference_steps=25 \
+ --music_encoder_model_name_or_path="/root/StableAnimator_Music/checkpoints/Animation/checkpoint-40000/music_encoder-40000.pth" \
+ --face_encoder_model_name_or_path="/root/StableAnimator_Music/checkpoints/Animation/checkpoint-40000/face_encoder-40000.pth" \
+ --unet_model_name_or_path="/root/StableAnimator_Music/checkpoints/Animation/checkpoint-40000/unet-40000.pth" \
+ --tile_size=16 \
+ --overlap=4 \
+ --noise_aug_strength=0.02 \
+ --frames_overlap=4 \
+ --decode_chunk_size=4 \
+ --gradient_checkpointing
